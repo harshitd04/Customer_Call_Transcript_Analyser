@@ -1,0 +1,24 @@
+Timestamp,Transcript,Summary,Sentiment
+2025-09-19 22:10:59,"Customer: Hi, I was trying to book a slot yesterday but the payment failed. I've been trying for hours and I'm really frustrated.
+    Agent: I'm so sorry to hear about the payment issue. Let me check your account right away and see what happened.
+    Customer: This is really annoying. I need this booking confirmed today for my meeting tomorrow.
+    Agent: I completely understand your frustration. I can see the charge went through on our end. Let me process your booking immediately and send you a confirmation email.
+    Customer: Oh, that would be great! Thank you for sorting this out quickly.
+    Agent: You're welcome! Your booking is now confirmed. You should receive the confirmation email within 5 minutes.","The customer called to report a failed payment issue while trying to book a slot, which caused frustration as they needed the booking confirmed urgently for a meeting the next day. The agent investigated and found that the charge had gone through, allowing them to process the booking immediately. The customer's booking was successfully confirmed, and they were informed that a confirmation email would be sent within 5 minutes.",Neutral
+2025-09-19 22:11:38,"Customer: Hi, I was trying to book a slot yesterday but the payment failed. I've been trying for hours and I'm really frustrated.
+    Agent: I'm so sorry to hear about the payment issue. Let me check your account right away and see what happened.
+    Customer: This is really annoying. I need this booking confirmed today for my meeting tomorrow.
+    Agent: I completely understand your frustration. I can see the charge went through on our end. Let me process your booking immediately and send you a confirmation email.
+    Customer: Oh, that would be great! Thank you for sorting this out quickly.
+    Agent: You're welcome! Your booking is now confirmed. You should receive the confirmation email within 5 minutes.","The customer called to report a failed payment issue while trying to book a slot, which caused frustration as they needed the booking confirmed urgently for a meeting the next day. The agent investigated and found that the charge had gone through, allowing them to process the booking immediately. The customer's booking was successfully confirmed, and they were informed that a confirmation email would be sent within 5 minutes.",Neutral
+2025-09-19 22:21:52,vewve,"There is no customer call transcript to summarize. Please provide the actual transcript, and I will be happy to assist you in summarizing the key issues and outcomes in 2-3 clear and concise sentences.",Neutral
+2025-09-19 22:57:21,"Customer: Hello, I placed an order for vegetables yesterday evening, and it still hasn’t arrived. It was supposed to be delivered by 9 pm.  
+Agent: I’m really sorry about this. Let me check the status of your order. Could you confirm your order ID?  
+Customer: It’s BB12345.  
+Agent: Thank you. I see here that the order was delayed because of stock unavailability at your nearest warehouse.  
+Customer: But why wasn’t I informed? I waited the whole evening and had to go out to buy groceries late at night.  
+Agent: I completely understand your frustration. The system should have notified you, but unfortunately, it didn’t update in time.  
+Customer: This is very disappointing. I already paid online, and now I have neither the groceries nor a clear update.  
+Agent: I apologize for the inconvenience. I can only initiate a refund right now—it may take 5-7 business days to reflect in your bank account.  
+Customer: That’s not acceptable. I needed the items yesterday itself. This is really poor service.  
+Agent: I truly regret the experience. I’ll escalate this feedback, but for now, the refund is the only option.","The customer's order for vegetables, BB12345, was delayed due to stock unavailability at the nearest warehouse and failed to arrive by the promised 9 pm delivery time. The customer was not informed of the delay, causing inconvenience and frustration, and is now being offered a refund that will take 5-7 business days to process. The customer expressed disappointment and dissatisfaction with the service, and the agent apologized and agreed to escalate the feedback.",Negative

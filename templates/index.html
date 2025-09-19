@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Call Transcript Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Customer Call Transcript Analyzer</h1>
+            
+        </header>
+        
+        <main>
+            <form method="POST" action="/analyze" class="analysis-form">
+                <div class="form-group">
+                    <label for="transcript" class="form-label">Enter Customer Call Transcript:</label>
+                    <textarea 
+                        id="transcript" 
+                        name="transcript" 
+                        class="form-textarea"
+                        placeholder="Paste your customer call transcript here...&#10;&#10;Example:&#10;Customer: Hi, I was trying to book a slot yesterday but the payment failed. I've been charged but didn't get confirmation.&#10;Agent: I'm sorry to hear about the payment issue. Let me check your account right away.&#10;Customer: This is really frustrating. I need this booking confirmed today.&#10;Agent: I understand your frustration. I can see the charge went through and I'm processing your booking now."
+                        required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Analyze Transcript</button>
+            </form>
+            
+            {% if result %}
+            <div class="result-container success">
+                <h3 class="result-title">Analysis Results</h3>
+                <div class="result-item">
+                    <span class="result-label">Summary:</span>
+                    <p class="result-text">{{ result.summary }}</p>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">Sentiment:</span>
+                    <span class="sentiment-badge sentiment-{{ result.sentiment.lower() }}">
+                        {{ result.sentiment }}
+                    </span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">Output File:</span>
+                    <span class="file-info">call_analysis.csv</span>
+                </div>
+            </div>
+            {% endif %}
+            
+            {% if error %}
+            <div class="result-container error">
+                <h3 class="result-title">Error</h3>
+                <p class="error-text">{{ error }}</p>
+            </div>
+            {% endif %}
+        </main>
+        
+        <footer>
+            <!-- <div class="api-info">
+                <h4>API Endpoint</h4>
+                <p>POST to <code>/api/analyze</code> with JSON: <code>{"transcript": "your_text"}</code></p>
+            </div> -->
+        </footer>
+    </div>
+</body>
+</html>
